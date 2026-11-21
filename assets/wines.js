@@ -2635,12 +2635,12 @@ window.WINES = [
   }
  },
  {
-  "status": "ord",
+  "status": "mid",
   "name": "Loco Cimbali Pinot Blanc 2024",
   "producer": "Loco Cimbali",
   "region": "Россия, Крым",
   "sugar": "сухое",
-  "note": "Любимый производитель, ещё один белый сорт после Orange и Viognier",
+  "note": "Яркое, горьковатое, не на каждый день.",
   "url": "https://simplewine.ru/catalog/product/loco_cimbali_pinot_blanc_2023_075_159949/",
   "id": "w159949",
   "type": "вино",
