@@ -2640,7 +2640,7 @@ window.WINES = [
   "producer": "Loco Cimbali",
   "region": "Россия, Крым",
   "sugar": "сухое",
-  "note": "Яркое, горьковатое, не на каждый день.",
+  "note": "Вкус яркий, с заметной горчинкой. Для нас это вино под настроение.",
   "url": "https://simplewine.ru/catalog/product/loco_cimbali_pinot_blanc_2023_075_159949/",
   "id": "w159949",
   "type": "вино",
