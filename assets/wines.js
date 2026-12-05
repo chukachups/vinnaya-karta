@@ -4,6 +4,23 @@
 // Аэратор сайт подсказывает сам (aerate() в app.js); чтобы поправить — поле "aerate": ["Да", "пояснение"].
 window.WINES = [
  {
+  "id": "legend-of-crimea-white-blend",
+  "status": "ok",
+  "name": "The Legend of Crimea White Blend",
+  "producer": "Золотое Поле",
+  "region": "Россия, Крым",
+  "sugar": "сухое",
+  "grape": "мальвазия, совиньон блан",
+  "note": "Отличное белое, яркое и ароматное. По выразительности аромата, на мой вкус, вполне наравне с Pfefferer. Сначала белые цветы и спелый персик, а в послевкусии неожиданно проступает чёрный перец. Именно эта лёгкая пряность и запоминается.",
+  "url": "https://issi-spirits.ru/catalog/beloe-vino/vino-legenda-kryma-vayt-blend/",
+  "shop": "ISSI Spirits",
+  "img": {
+   "bottle": "img/legend-of-crimea-white-blend.webp"
+  },
+  "color": "белое",
+  "type": "вино"
+ },
+ {
   "id": "t01",
   "status": "ok",
   "name": "Pfefferer Sun",
